@@ -495,7 +495,7 @@ jobs:
             echo "BUILD_VERSION=$BUILD_VERSION" >> $GITHUB_ENV
 
     - name: "👍 Upload Artifact"
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v5
       with:
         name: nano-for-windows_${{ env.BUILD_VERSION }}
         path: |
